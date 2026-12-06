@@ -426,6 +426,9 @@
   font-size: 0.92rem;
   font-weight: 650;
 }
+.md-typeset .course-info__exam .exam-date {
+  color: #B42318;
+}
 
 @media (max-width: 640px) {
   .md-typeset .course-info__facts dl {
